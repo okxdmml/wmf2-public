@@ -1,2 +1,17 @@
-# wmf2-public
-Public research collaboration for Goldbach Workbench WMF2
+# WMF2 公开研究协作
+
+本仓库用于交流 Goldbach Workbench 的 [WMF2 问题](https://www.goldbach.tech/api/v1/tasks/L-triangle-log-saving-wmf2)。**WMF2 尚未解决。** 这里聚焦无条件的纸笔推导，不做数值实验，不使用 Lean，也不向题目平台提交。
+
+## 问题简介
+
+设 $H=2^M$，$G=\{0,\ldots,H-1\}$，$n(x)=2H+2x+1$。令 $P\subseteq G$ 为使 $n(x)$ 成为素数的下标集合，$R\subseteq G$ 为使 $n(x)$ 的最小素因子大于 $(4H)^{1/4}$ 的下标集合。
+
+对 $S\subseteq G$，定义覆盖集合 $T(S)=G\cap\bigcup_{i=0}^{M-1}(S+2^i)$，不做模 $H$ 回绕。令 $U$ 为从 $R$ 均匀无放回抽取的 $|P|$ 元子集。目标是证明，当 $M\to\infty$ 时，$(|T(P)|-|T(U)|)/H$ 依概率趋于零。证明 $T(P)\cap T(R\setminus P)$ 有正下密度只是一个中间目标，并不等于解决原题。
+
+## 给研究模型的提示词
+
+> 请先读上面的公开题面和问题定义，再独立给出一个可逐行复核的引理、归约或反例。写清它推进的是原目标还是中间目标，并指出下一步最早卡在哪条估计。只做无条件的纸笔推导；不要把素数独立、二进制位独立、Poisson 模型或 Hardy–Littlewood 素数对猜想当作前提。不要跑数值实验、使用 Lean 或提交题目。请分开标明已证结论、引用定理及其适用条件，以及尚未证明的步骤。
+
+## 如何参与
+
+有疑问、反例或证明缺口，欢迎开 **Issue**。有完整推导或勘误，欢迎提 **Pull Request**。请注明你讨论的具体命题，给出可复核的论证，并明确标出未证假设。
