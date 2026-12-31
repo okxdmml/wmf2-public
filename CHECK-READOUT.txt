@@ -1,0 +1,6 @@
+X=1024, D=32, q=5: exact same table; prime gap=2 PASS
+M=12 R=1702 P=872 groups=2 prime_gap=4 q1=53 q2=59 separate_L1=(24,22) joint_modulus=3127 corrections=114 entire_true_pool_exact=PASS
+M=14 R=6284 P=3030 groups=21 prime_gap=42 q1=89 q2=97 separate_L1=(202,204) joint_modulus=8633 corrections=484 entire_true_pool_exact=PASS
+M=16 R=22413 P=10749 groups=82 prime_gap=164 q1=149 q2=151 separate_L1=(626,624) joint_modulus=22499 corrections=1688 entire_true_pool_exact=PASS
+M=18 R=80121 P=38635 groups=344 prime_gap=688 q1=257 q2=263 separate_L1=(2124,2170) joint_modulus=67591 corrections=5424 entire_true_pool_exact=PASS
+All finite diagnostics passed; no asymptotic estimate inferred.
