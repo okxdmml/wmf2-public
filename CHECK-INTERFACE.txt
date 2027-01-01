@@ -1,0 +1,5 @@
+M= 4 H=  16 m=  7 r= 16 D_exact=-0.0197716346 flow=-0.0112891107 shadow_error=-0.0652625454
+M= 6 H=  64 m= 23 r= 42 D_exact=-0.0226118386 flow=-0.0077458140 shadow_error=-0.0376377399
+M= 8 H= 256 m= 75 r=136 D_exact=-0.0071632639 flow=+0.0043506633 shadow_error=+0.0275652458
+M=10 H=1024 m=255 r=468 D_exact=-0.0114121518 flow=-0.0043762020 shadow_error=+0.0317623516
+PASS: exact finite identities only; no asymptotic or WMF2 claim.
